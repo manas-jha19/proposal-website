@@ -1,0 +1,75 @@
+:root {
+  /* ==========================
+   Colors
+========================== */
+  --color-surface: #1e293b;
+  --color-primary: #ff4d6d;
+  --color-secondary: #ff8fa3;
+  --color-accent: #ffd166;
+  --color-text: #ffffff;
+  --color-text-muted: #cbd5e1;
+  --color-border: #334155;
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-background: #0f172a;
+
+  /* ==========================
+   Spacing
+========================== */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+
+  /* ==========================
+   Typography
+========================== */
+  --font-primary: "Poppins", sans-serif;
+  --font-secondary: "Great Vibes", cursive;
+
+  /* ==========================
+   radius
+========================== */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+
+  /* ==========================
+   font size
+========================== */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2rem;
+
+  /* ==========================
+   Shadow
+========================== */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 25px rgba(255, 77, 109, 0.45);
+
+  /* ==========================
+   Transition
+========================== */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* ==========================
+   Z Index
+========================== */
+  --z-base: 1;
+  --z-content: 10;
+  --z-overlay: 100;
+  --z-modal: 1000;
+}
