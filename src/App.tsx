@@ -1,9 +1,11 @@
+import MainLayout from "./components/layout/MainLayout";
+import Splash from "./pages/Splash";
+
 function App() {
   return (
-    <>
-      <h1>Proposal website❤️</h1>
-      <button>Click me</button>
-    </>
+    <MainLayout>
+      <Splash />
+    </MainLayout>
   );
 }
 export default App;
