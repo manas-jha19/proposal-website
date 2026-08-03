@@ -1,8 +1,31 @@
 import Stars from "../../components/effects/stars";
+import Aurora from "../../components/Aurora/Aurora";
+import SoftAurora from "../../components/SoftAurora/SoftAurora";
+import { motion } from "framer-motion";
 import "./Welcome.css";
+import CanvasStars from "../../components/effects/CanvasStars/CanvasStars";
 const Welcome = () => {
   return (
     <section className="welcome">
+      {/* <Aurora /> */}
+      <SoftAurora
+        speed={0.35}
+        scale={1.25}
+        brightness={0.7}
+        color1="#ff80bf"
+        color2="#8b5cf6"
+        noiseFrequency={1.6}
+        noiseAmplitude={0.8}
+        bandHeight={0.68}
+        bandSpread={0.65}
+        octaveDecay={0.55}
+        layerOffset={0.7}
+        colorSpeed={0.18}
+        enableMouseInteraction={false}
+      />
+      {/* <Stars /> */}
+      <CanvasStars />
+      <div className="welcome__glow"></div>
       <div className="welcome__hearts">
         <span></span>
         <span></span>
@@ -13,20 +36,65 @@ const Welcome = () => {
         <span></span>
         <span></span>
       </div>
-      <Stars />
-      <div className="welcome__glow"></div>
-      <div className="welcome__content">
+
+      <motion.div
+        className="welcome__content"
+        initial={{
+          opacity: 0,
+          y: 40,
+        }}
+        animate={{
+          opacity: 1,
+          y: 0,
+        }}
+        transition={{
+          duration: 1,
+          ease: "easeOut",
+        }}
+      >
         <p className="welcome__subtitle">Hi ❤️</p>
-        <h1>
-          I Made Something
+        <motion.h1
+          initial={{
+            opacity: 0,
+            scale: 0.9,
+          }}
+          animate={{
+            opacity: 1,
+            scale: 1,
+          }}
+          transition={{
+            delay: 0.3,
+            duration: 0.8,
+          }}
+        >
+          I Made
           <br />
-          Special For You 🩷
-        </h1>
+          Something
+          <br />
+          Special For You
+          <span className="welcome__heart"> 🩷</span>
+        </motion.h1>
         <p className="welcome__text">
           Every click from here is a little piece of my heart.
         </p>
-        <button className="welcome__btn">Begin Our Story ❤️</button>
-      </div>
+        <motion.button
+          className="welcome__btn"
+          whileHover={{
+            scale: 1.05,
+            y: -5,
+          }}
+          whileTap={{
+            scale: 0.96,
+          }}
+          transition={{
+            type: "spring",
+            stiffness: 300,
+            damping: 18,
+          }}
+        >
+          Begin Our Story ❤️
+        </motion.button>
+      </motion.div>
     </section>
   );
 };
