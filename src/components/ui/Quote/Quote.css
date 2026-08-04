@@ -1,0 +1,34 @@
+blockquote {
+  border-left: 4px solid #ff5c8d;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 22px;
+  font-style: italic;
+  color: #f3b8cb;
+  opacity: 0.9;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 92, 141, 0.12),
+    rgba(255, 255, 255, 0.04)
+  );
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.35s;
+}
+blockquote::before {
+  content: "❝";
+
+  position: absolute;
+
+  top: -18px;
+  right: 20px;
+  font-size: 80px;
+
+  opacity: 0.08;
+}
+blockquote:hover {
+  transform: translateY(-2px);
+
+  transition: 0.3s;
+}
