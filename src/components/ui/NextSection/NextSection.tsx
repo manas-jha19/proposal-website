@@ -1,0 +1,28 @@
+import GalleryStack from "../GalleryStack/GalleryStack";
+import "./NextSection.css";
+interface NextSectionProps {
+  title: string;
+  description: string;
+  buttonText: string;
+  onClick(): void;
+  item: string[];
+}
+
+const NextSection = ({
+  title,
+  description,
+  buttonText,
+  onClick,
+  item,
+}: NextSectionProps) => {
+  return (
+    <div className="next-section">
+      {/* <div className="next-section__icon">📷</div> */}
+      <GalleryStack image={item} />
+      <h2>{title}</h2>
+      <p>{description}</p>
+      <button onClick={onClick}>{buttonText}</button>
+    </div>
+  );
+};
+export default NextSection;

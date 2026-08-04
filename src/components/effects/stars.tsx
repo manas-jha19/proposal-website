@@ -1,7 +1,7 @@
 import "./stars.css";
 
 const Stars = () => {
-  const stars = Array.from({ length: 55 });
+  const stars = Array.from({ length: 20 });
   return (
     <div className="stars">
       {stars.map((_, index) => (
