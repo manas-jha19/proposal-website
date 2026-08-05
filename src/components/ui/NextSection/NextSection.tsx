@@ -1,4 +1,5 @@
 import GalleryStack from "../GalleryStack/GalleryStack";
+
 import "./NextSection.css";
 interface NextSectionProps {
   title: string;

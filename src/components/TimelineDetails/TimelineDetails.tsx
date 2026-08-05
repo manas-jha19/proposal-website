@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import TimelineHero from "./TimelineHero/TimelineHero";
 import TimelineContent from "./TimelineContent/TimelineContent";
 import NextSection from "../ui/NextSection/NextSection";
+import Gallery from "../../pages/Gallery/Gallery";
 interface TimelineDetailsProps {
   item: TimelineItem;
   isLastStory: boolean;
@@ -40,7 +41,9 @@ const TimelineDetails = ({ item, isLastStory }: TimelineDetailsProps) => {
           title="Every memory has a picture ❤️"
           description="Let's relive every beautiful moment together."
           buttonText="Open Our Gallery ❤️→"
-          onClick={() => {}}
+          onClick={() => {
+            Gallery;
+          }}
         />
       )}
     </motion.div>

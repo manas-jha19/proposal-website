@@ -8,44 +8,53 @@ export const timelineData: TimelineItem[] = [
     id: 1,
     icon: "👋",
     title: "The First Hello",
-    description: "Every beautiful story begins with a simple hello.",
-    date: "01/01/2020",
-    location: "Instagram 💌",
-    quote: "this is hello quote",
+    description:
+      "A simple message turned into the beginning of something truly unforgettable.",
+    date: "14 February 2023",
+    location: "Social Media 💌",
+    quote:
+      "Sometimes a single 'Hello' is all it takes to change your entire story.",
     image: HelloImg,
     galleryPreview: [HelloImg],
   },
+
   {
     id: 2,
     icon: "😊",
-    title: "First Smile",
-    description: "That smile stayed in my mind forever.",
-    date: "26/01/2020",
-    location: "Video call",
-    quote: "this is smile quote",
+    title: "The First Smile",
+    description:
+      "Your smile became my favorite memory long before we ever met in person.",
+    date: "02 March 2023",
+    location: "Late Night Video Call 📹",
+    quote: "Some smiles are beautiful, but yours felt like home.",
     image: SmileImg,
     galleryPreview: [SmileImg],
   },
+
   {
     id: 3,
     icon: "🌸",
-    title: "Getting Close",
-    description: "Every conversation made us know each other a little more.",
-    date: "020/04/2020",
-    location: "thane mumbai",
-    quote: "this is getting close quote",
+    title: "Growing Closer",
+    description:
+      "Every conversation made us laugh a little more and care a little deeper.",
+    date: "18 April 2023",
+    location: "Our Favorite Café ☕",
+    quote: "The best relationships are built one conversation at a time.",
     image: CloseImg,
     galleryPreview: [CloseImg],
   },
+
   {
     id: 4,
     icon: "❤️",
-    title: "A Beautiful Journey",
-    description: "Now every moment feels special because you're in it.",
-    date: "01/10/2020",
-    location: "Andheri mumbai",
-    quote: "this is journey quote",
+    title: "Our Beautiful Journey",
+    description:
+      "What started as a coincidence slowly became the happiest chapter of our lives.",
+    date: "01 July 2023",
+    location: "A Special Place 🌇",
+    quote:
+      "Every love story is beautiful, but ours became my favorite adventure.",
     image: JourneyImg,
-    galleryPreview: [JourneyImg],
+    galleryPreview: [HelloImg, SmileImg, CloseImg, JourneyImg],
   },
 ];
