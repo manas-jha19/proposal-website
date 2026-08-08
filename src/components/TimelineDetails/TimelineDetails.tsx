@@ -4,11 +4,16 @@ import { motion } from "framer-motion";
 import TimelineHero from "./TimelineHero/TimelineHero";
 import TimelineContent from "./TimelineContent/TimelineContent";
 import NextSection from "../ui/NextSection/NextSection";
+import Gallery from "../../pages/Gallery/Gallery";
+
+import { useNavigate } from "react-router-dom";
+
 interface TimelineDetailsProps {
   item: TimelineItem;
   isLastStory: boolean;
 }
 const TimelineDetails = ({ item, isLastStory }: TimelineDetailsProps) => {
+  const navigate = useNavigate();
   return (
     <motion.div
       className="timeline-details"
@@ -40,7 +45,7 @@ const TimelineDetails = ({ item, isLastStory }: TimelineDetailsProps) => {
           title="Every memory has a picture ❤️"
           description="Let's relive every beautiful moment together."
           buttonText="Open Our Gallery ❤️→"
-          onClick={() => {}}
+          onClick={() => navigate("/gallery")}
         />
       )}
     </motion.div>
