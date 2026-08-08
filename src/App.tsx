@@ -30,6 +30,7 @@ function App() {
         path="/timeline"
         element={
           <MainLayout>
+            <ScrollToTop />
             <Timeline />
           </MainLayout>
         }
@@ -47,6 +48,7 @@ function App() {
         path="/letter"
         element={
           <MainLayout>
+            <ScrollToTop />
             <Letter />
           </MainLayout>
         }

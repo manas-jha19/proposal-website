@@ -1,6 +1,5 @@
 import "./GalleryViewer.css";
 import type { GalleryItem } from "../../../types/gallery";
-import NextSection from "../../ui/NextSection/NextSection";
 
 interface GalleryViewerProps {
   item: GalleryItem;
@@ -20,6 +19,7 @@ const GalleryViewer = ({
   return (
     <div className="gallery-viewer">
       <img
+        key={item.id}
         src={item.image}
         alt={item.title}
         className="gallery-viewer__image"
