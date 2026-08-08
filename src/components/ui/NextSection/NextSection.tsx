@@ -6,7 +6,7 @@ interface NextSectionProps {
   description: string;
   buttonText: string;
   onClick(): void;
-  item: string[];
+  galleryImage?: string[];
 }
 
 const NextSection = ({
@@ -14,12 +14,13 @@ const NextSection = ({
   description,
   buttonText,
   onClick,
-  item,
+  galleryImage,
 }: NextSectionProps) => {
   return (
     <div className="next-section">
       {/* <div className="next-section__icon">📷</div> */}
-      <GalleryStack image={item} />
+      {galleryImage && <GalleryStack image={galleryImage} />}
+
       <h2>{title}</h2>
       <p>{description}</p>
       <button onClick={onClick}>{buttonText}</button>

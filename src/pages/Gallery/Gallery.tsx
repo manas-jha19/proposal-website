@@ -2,10 +2,12 @@ import "./Gallery.css";
 import { useState } from "react";
 import { galleryData } from "../../data/gallery";
 import GalleryViewer from "../../components/Gallery/GalleryViewer/GalleryViewer";
+import NextSection from "../../components/ui/NextSection/NextSection";
 import GalleryThumbnails from "../../components/Gallery/GalleryThumbnails/GalleryThumbnails";
+import { useNavigate } from "react-router-dom";
 
 const Gallery = () => {
-  const [activeId, setActiveId] = useState(2);
+  const [activeId, setActiveId] = useState(1);
   const activeImage = galleryData.find((item) => item.id === activeId);
   const handleSelect = (id: number) => {
     setActiveId(id);
@@ -20,6 +22,8 @@ const Gallery = () => {
       setActiveId((next) => next + 1);
     }
   };
+  const lastImage = activeId == galleryData.length;
+  const navigate = useNavigate();
   return (
     <section className="gallery">
       <div className="gallery-title">
@@ -38,6 +42,14 @@ const Gallery = () => {
           onPrevious={handlePrev}
           isFirst={activeId === 1}
           isLast={activeId === galleryData.length}
+        />
+      )}
+      {lastImage && (
+        <NextSection
+          title="A Letter From My Heart 💌"
+          description="Some feelings are better expressed with words."
+          buttonText="Read Letter"
+          onClick={() => navigate("/letter")}
         />
       )}
     </section>

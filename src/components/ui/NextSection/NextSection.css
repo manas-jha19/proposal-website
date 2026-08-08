@@ -1,8 +1,9 @@
 .next-section {
-  margin-top: 32px;
-  padding: 28px;
+  width: min(480px, 100%);
+  margin: 36px auto 0;
+  padding: 24px 28px;
   border-radius: 24px;
-  background: linear-gradient(135deg, #2c3049, #3d2f4d, #242b47);
+  background: linear-gradient(135deg, #2b3046, #34304d, #2a324b);
   background-size: 300% 300%;
   border: 1px solid rgba(255, 255, 255, 0.08);
   text-align: center;

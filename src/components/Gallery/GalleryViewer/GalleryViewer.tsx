@@ -1,5 +1,6 @@
 import "./GalleryViewer.css";
 import type { GalleryItem } from "../../../types/gallery";
+import NextSection from "../../ui/NextSection/NextSection";
 
 interface GalleryViewerProps {
   item: GalleryItem;

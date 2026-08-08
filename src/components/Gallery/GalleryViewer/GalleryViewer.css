@@ -7,6 +7,7 @@
   border-radius: 32px;
   backdrop-filter: blur(18px);
   transition: 0.35s;
+  scroll-behavior: smooth;
 }
 .gallery-viewer:hover {
   transform: translateY(-4px);
@@ -19,7 +20,7 @@
   height: 520px;
   max-width: 380px;
   margin: 0 auto;
-  max-height: 60vh;
+  max-height: 50vh;
   aspect-ratio: 3/4;
   border-radius: 28px;
   display: block;
@@ -67,34 +68,23 @@
 
 .gallery-viewer__actions button {
   flex: 1;
-
   height: 52px;
-
   border: none;
-
   border-radius: 16px;
-
   cursor: pointer;
-
   font-size: 16px;
-
   font-weight: 600;
-
   background: rgba(255, 255, 255, 0.08);
-
   color: white;
-
   transition: 0.3s;
 }
 
 .gallery-viewer__actions button:hover:not(:disabled) {
   transform: translateY(-2px);
-
   background: #ff5c8d;
 }
 
 .gallery-viewer__actions button:disabled {
   opacity: 0.35;
-
   cursor: not-allowed;
 }

@@ -1,10 +1,10 @@
-import Stars from "../../components/effects/stars";
-import Aurora from "../../components/Aurora/Aurora";
+import { useNavigate } from "react-router-dom";
 import SoftAurora from "../../components/SoftAurora/SoftAurora";
 import { motion } from "framer-motion";
 import "./Welcome.css";
 import CanvasStars from "../../components/effects/CanvasStars/CanvasStars";
 const Welcome = () => {
+  const navigate = useNavigate();
   return (
     <section className="welcome">
       {/* <Aurora /> */}
@@ -91,6 +91,7 @@ const Welcome = () => {
             stiffness: 300,
             damping: 18,
           }}
+          onClick={() => navigate("/timeline")}
         >
           Begin Our Story ❤️
         </motion.button>
