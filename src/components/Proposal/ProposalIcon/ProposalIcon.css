@@ -1,0 +1,28 @@
+.proposal-icon {
+  display: block;
+  font-size: 3.4rem;
+  position: relative;
+  margin-bottom: 24px;
+  filter: drop-shadow(0 0 12px rgba(190, 150, 255, 0.45))
+    drop-shadow(0 0 25px rgba(255, 122, 168, 0.2));
+  animation: proposalFloat 3s ease-in-out infinite;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .proposal-icon {
+    font-size: 2.7rem;
+    margin-bottom: 24px;
+  }
+}
+
+@keyframes proposalFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}

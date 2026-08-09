@@ -6,54 +6,22 @@ import Welcome from "./pages/Welcome";
 import { Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/common/ScrollToTop";
 import Letter from "./pages/Letter/Letter";
+import Proposal from "./pages/Proposal/Proposal";
 
 function App() {
   return (
-    <Routes>
-      <Route
-        path="/"
-        element={
-          <MainLayout>
-            <Splash />
-          </MainLayout>
-        }
-      />
-      <Route
-        path="/welcome"
-        element={
-          <MainLayout>
-            <Welcome />
-          </MainLayout>
-        }
-      />
-      <Route
-        path="/timeline"
-        element={
-          <MainLayout>
-            <ScrollToTop />
-            <Timeline />
-          </MainLayout>
-        }
-      />
-      <Route
-        path="/gallery"
-        element={
-          <MainLayout>
-            <ScrollToTop />
-            <Gallery />
-          </MainLayout>
-        }
-      />
-      <Route
-        path="/letter"
-        element={
-          <MainLayout>
-            <ScrollToTop />
-            <Letter />
-          </MainLayout>
-        }
-      />
-    </Routes>
+    <MainLayout>
+      <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<Splash />} />
+        <Route path="/welcome" element={<Welcome />} />
+        <Route path="/timeline" element={<Timeline />} />
+        <Route path="/gallery" element={<Gallery />} />
+        <Route path="/letter" element={<Letter />} />
+        <Route path="/proposal" element={<Proposal />} />
+        <Route path="/celebration" element={<div>Celebrate</div>} />
+      </Routes>
+    </MainLayout>
   );
 }
 export default App;
