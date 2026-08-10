@@ -36,9 +36,11 @@ const ProposalAction = ({
     return "Nice try! 😄❤️";
   };
   const onMouseEnter = () => {
-    const x = Math.floor(Math.random() * 120) - 70;
-    const y = Math.floor(Math.random() * 150) - 100;
-    setNoPosition({ x, y });
+    if (notYetCount > 3) {
+      const x = Math.floor(Math.random() * 120) - 70;
+      const y = Math.floor(Math.random() * 150) - 100;
+      setNoPosition({ x, y });
+    }
   };
   return (
     <div className="proposal-actions-wrapper">

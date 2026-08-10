@@ -4,6 +4,8 @@ import { galleryData } from "../../data/gallery";
 import GalleryViewer from "../../components/Gallery/GalleryViewer/GalleryViewer";
 import NextSection from "../../components/ui/NextSection/NextSection";
 import GalleryThumbnails from "../../components/Gallery/GalleryThumbnails/GalleryThumbnails";
+import galleryMusic from "../../assets/music/gallery.mp3";
+import BackgroundMusic from "../../components/BackgroundMusic/BackgroundMusic";
 import { useNavigate } from "react-router-dom";
 
 const Gallery = () => {
@@ -26,6 +28,7 @@ const Gallery = () => {
   const navigate = useNavigate();
   return (
     <section className="gallery">
+      <BackgroundMusic src={galleryMusic} volume={0.5} loop />
       <div className="gallery-title">
         <h1>Our Memories ❤️</h1>
         <p>Every picture tells a part of our story.</p>

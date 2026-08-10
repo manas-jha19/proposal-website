@@ -4,6 +4,8 @@ import { timelineData } from "../../data/timeline";
 import { useState, useRef, useEffect, useCallback } from "react";
 import TimelineDetails from "../../components/TimelineDetails/TimelineDetails";
 import { AnimatePresence } from "framer-motion";
+import timelimeMusic from "../../assets/music/timeline.mp3";
+import BackgroundMusic from "../../components/BackgroundMusic/BackgroundMusic";
 
 const Timeline = () => {
   const [activeId, setActiveId] = useState(0);
@@ -30,6 +32,7 @@ const Timeline = () => {
 
   return (
     <section className="timeline">
+      <BackgroundMusic src={timelimeMusic} volume={0.6} loop />
       {timelineData.map((item) => (
         <TimelineCard
           key={item.id}

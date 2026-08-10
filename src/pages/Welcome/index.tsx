@@ -3,11 +3,14 @@ import SoftAurora from "../../components/SoftAurora/SoftAurora";
 import { motion } from "framer-motion";
 import "./Welcome.css";
 import CanvasStars from "../../components/effects/CanvasStars/CanvasStars";
+import welcomeMusic from "../../assets/music/welcome.mp3";
+import BackgroundMusic from "../../components/BackgroundMusic/BackgroundMusic";
 const Welcome = () => {
   const navigate = useNavigate();
   return (
     <section className="welcome">
       {/* <Aurora /> */}
+      <BackgroundMusic src={welcomeMusic} volume={0.5} loop />
       <SoftAurora
         speed={0.35}
         scale={1.25}
