@@ -11,7 +11,6 @@ const TimelineCard = ({ item, isActive, onSelect }: TimelineCardProps) => {
   const cardClass = isActive
     ? "timeline-card timeline-card--active"
     : "timeline-card";
-  console.log("Rendering:", item.title);
   return (
     <div className={cardClass} onClick={() => onSelect(item.id)}>
       <div className="timeline-icon">{item.icon}</div>

@@ -1,12 +1,13 @@
 import MainLayout from "./components/layout/MainLayout";
 import Gallery from "./pages/Gallery/Gallery";
-import Splash from "./pages/Splash";
-import Timeline from "./pages/Timeline";
-import Welcome from "./pages/Welcome";
+import Splash from "./pages/Splash/Splash";
+import Timeline from "./pages/Timeline/Timeline";
+import Welcome from "./pages/Welcome/Welcome";
 import { Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/common/ScrollToTop";
 import Letter from "./pages/Letter/Letter";
 import Proposal from "./pages/Proposal/Proposal";
+import Celebration from "./pages/Celebration/Celebration";
 function App() {
   return (
     <MainLayout>
@@ -18,6 +19,7 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/letter" element={<Letter />} />
         <Route path="/proposal" element={<Proposal />} />
+        <Route path="/celebration" element={<Celebration />} />
       </Routes>
     </MainLayout>
   );

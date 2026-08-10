@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import SoftAurora from "../../components/SoftAurora/SoftAurora";
+import SoftAurora from "../../assets/images/backgrounds/SoftAurora/SoftAurora";
 import { motion } from "framer-motion";
 import "./Welcome.css";
 import CanvasStars from "../../components/effects/CanvasStars/CanvasStars";
@@ -9,7 +9,6 @@ const Welcome = () => {
   const navigate = useNavigate();
   return (
     <section className="welcome">
-      {/* <Aurora /> */}
       <BackgroundMusic src={welcomeMusic} volume={0.5} loop />
       <SoftAurora
         speed={0.35}
@@ -26,7 +25,6 @@ const Welcome = () => {
         colorSpeed={0.18}
         enableMouseInteraction={false}
       />
-      {/* <Stars /> */}
       <CanvasStars />
       <div className="welcome__glow"></div>
       <div className="welcome__hearts">
