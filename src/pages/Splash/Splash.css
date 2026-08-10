@@ -28,7 +28,7 @@
     transform var(--transition-normal),
     box-shadow var(--transition-normal);
 }
-@media (max-width: 480px) {
+@media (max-width: 768px) {
   .splash {
     width: 100%;
     min-height: 80dvh;
@@ -144,6 +144,40 @@
   opacity: 0;
 
   animation: fadeUpP 0.8s ease 0.6s forwards;
+}
+.splash-button {
+  margin-top: 60px;
+  padding: 15px 34px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, #ff5b8f, #ff8fb5);
+  color: #fff;
+  animation: fadeDown 0.8s ease forwards;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 30px rgba(255, 92, 150, 0.25),
+    0 0 0 rgba(255, 92, 150, 0);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.splash-button:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 14px 35px rgba(255, 92, 150, 0.4),
+    0 0 20px rgba(255, 92, 150, 0.15);
+}
+
+.splash-button:active {
+  transform: scale(0.97);
 }
 @keyframes fadeUpP {
   from {

@@ -1,0 +1,45 @@
+.proposal-eyebrow {
+  margin-bottom: 20px;
+  color: #c7c7d4;
+  font-size: 1rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+}
+
+.proposal-question h1 {
+  margin: 0;
+  font-size: clamp(3.2rem, 4vw, 4.5rem);
+  line-height: 1.02;
+  font-weight: 800;
+  color: #ffffff;
+  position: relative;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.proposal-question h1 span {
+  display: block;
+  margin-top: 12px;
+  background: linear-gradient(90deg, #ff5f96, #ff8fba, #ffd1e1);
+  filter: drop-shadow(0 8px 20px rgba(255, 92, 141, 0.18));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 768px) {
+  .proposal-eyebrow {
+    font-size: 0.85rem;
+
+    letter-spacing: 0.14em;
+
+    margin-bottom: 18px;
+  }
+  .proposal-question h1 {
+    font-size: clamp(2.6rem, 11vw, 3.6rem);
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+  }
+}

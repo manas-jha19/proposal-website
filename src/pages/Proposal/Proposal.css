@@ -1,0 +1,109 @@
+.proposal-card {
+  width: min(760px, 100%);
+  padding: 56px 64px;
+  text-align: center;
+  border-radius: 34px;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 122, 168, 0.08),
+      transparent 35%
+    ),
+    linear-gradient(145deg, #24283f 0%, #1b2036 55%, #171c31 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 35px 90px rgba(0, 0, 0, 0.35),
+    0 0 80px rgba(255, 92, 141, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  animation: proposalAppear 0.9s ease both;
+}
+.proposal-card::before {
+  content: "";
+  position: absolute;
+
+  width: 280px;
+  height: 280px;
+
+  top: -160px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background: rgba(255, 92, 141, 0.16);
+
+  filter: blur(90px);
+
+  pointer-events: none;
+}
+
+/* Bottom ambient glow */
+.proposal-card::after {
+  content: "";
+  position: absolute;
+
+  width: 300px;
+  height: 180px;
+
+  bottom: -150px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background: rgba(116, 89, 255, 0.14);
+
+  filter: blur(80px);
+
+  pointer-events: none;
+}
+
+@keyframes proposalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .proposal-card {
+    width: 100%;
+    padding: 42px 22px;
+    border-radius: 28px;
+  }
+
+  .proposal-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .proposal-actions button {
+    width: 100%;
+  }
+}
+
+.proposal-response {
+  margin-top: 20px;
+
+  color: #ffb3cc;
+
+  font-size: 0.95rem;
+
+  animation: responseAppear 0.4s ease both;
+}
+
+.proposal-no--playful {
+  animation: playfulShake 0.45s ease;
+}
