@@ -7,7 +7,6 @@ import { Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/common/ScrollToTop";
 import Letter from "./pages/Letter/Letter";
 import Proposal from "./pages/Proposal/Proposal";
-
 function App() {
   return (
     <MainLayout>
@@ -19,7 +18,6 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/letter" element={<Letter />} />
         <Route path="/proposal" element={<Proposal />} />
-        <Route path="/celebration" element={<div>Celebrate</div>} />
       </Routes>
     </MainLayout>
   );

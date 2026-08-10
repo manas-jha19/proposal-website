@@ -1,5 +1,5 @@
 import type { GalleryItem } from "../types/gallery";
-import HelloImg from "../assets/images/timeline/hello.jpg";
+import HelloImg from "../assets/images/timeline/hello2.jpg";
 import SmileImg from "../assets/images/timeline/smile.jpg";
 import CloseImg from "../assets/images/timeline/close.jpg";
 import JourneyImg from "../assets/images/timeline/foravre.jpg";

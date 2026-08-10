@@ -6,7 +6,8 @@ import ProposalQuestions from "../../components/Proposal/ProposalQuestions/Propo
 import ProposalMessage from "../../components/Proposal/ProposalMessage/ProposalMessage";
 import ProposalHeart from "../../components/Proposal/ProposalHeart/ProposalHeart";
 import ProposalAction from "../../components/Proposal/ProposalAction/ProposalAction";
-
+import proposeMusic from "../../assets/music/proposal.mp3";
+import BackgroundMusic from "../../components/BackgroundMusic/BackgroundMusic";
 const Proposal = () => {
   const navigate = useNavigate();
 
@@ -16,6 +17,7 @@ const Proposal = () => {
 
   return (
     <section className="proposal">
+      <BackgroundMusic src={proposeMusic} volume={0.5} loop />
       <div className="proposal-card">
         <ProposalIcon icon="💍" />
         <ProposalQuestions
