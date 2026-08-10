@@ -1,0 +1,33 @@
+.celebration {
+  position: relative;
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 38px;
+  overflow: hidden;
+  isolation: isolate;
+  background: none;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .celebration {
+    border-radius: 30px;
+  }
+}
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration *,
+  .celebration *::before,
+  .celebration *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
+  }
+}

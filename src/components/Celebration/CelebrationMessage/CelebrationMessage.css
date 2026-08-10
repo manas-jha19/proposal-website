@@ -1,0 +1,211 @@
+.celebration__message {
+  position: relative;
+
+  max-width: 520px;
+
+  margin: 22px auto 0;
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: 1.05rem;
+
+  line-height: 1.8;
+}
+
+.celebration__message span {
+  color: rgba(255, 255, 255, 0.66);
+}
+
+.celebration__ring {
+  position: relative;
+
+  width: 120px;
+  height: 120px;
+
+  margin: 38px auto 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.celebration__ring span {
+  position: relative;
+  z-index: 2;
+
+  font-size: 4.5rem;
+
+  filter: drop-shadow(0 0 8px rgba(120, 210, 255, 0.9))
+    drop-shadow(0 0 25px rgba(120, 210, 255, 0.5));
+
+  animation: ringFloat 3s ease-in-out infinite;
+}
+
+.celebration__ring-glow {
+  position: absolute;
+
+  width: 85px;
+  height: 85px;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(120, 210, 255, 0.45),
+    transparent 70%
+  );
+
+  filter: blur(10px);
+
+  animation: ringGlow 2.5s ease-in-out infinite;
+}
+
+@keyframes ringFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-4deg);
+  }
+
+  50% {
+    transform: translateY(-9px) rotate(4deg);
+  }
+}
+
+@keyframes ringGlow {
+  0%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
+
+.celebration__forever {
+  position: relative;
+
+  margin: 0;
+
+  color: white;
+
+  font-family: var(--font-secondary);
+
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.12);
+}
+
+.celebration__forever small {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 1.8rem;
+}
+
+.celebration__forever p {
+  margin: 0;
+
+  color: #ffd7e5;
+
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+
+  line-height: 1.45;
+}
+
+.celebration__forever b {
+  display: inline-block;
+
+  margin-left: 6px;
+
+  color: #ff75a8;
+
+  font-family: sans-serif;
+
+  animation: heartBeat 1.3s infinite;
+}
+
+.celebration__button {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-width: 235px;
+
+  margin: 35px auto 0;
+
+  padding: 16px 28px;
+
+  border: 1px solid rgba(255, 255, 255, 0.22);
+
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, #ff4f8b, #ff78a8, #ff5c92);
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 12px 35px rgba(255, 70, 140, 0.35),
+    0 0 35px rgba(255, 70, 140, 0.12);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.celebration__button:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 18px 45px rgba(255, 70, 140, 0.5),
+    0 0 45px rgba(255, 70, 140, 0.25);
+}
+
+.celebration__button:active {
+  transform: scale(0.97);
+}
+
+.celebration__button b {
+  color: #ffe6ef;
+
+  animation: heartBeat 1.2s infinite;
+}
+
+.celebration__footer {
+  margin: 24px 0 0;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-size: 0.78rem;
+
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 768px) {
+  .celebration__message {
+    font-size: 0.94rem;
+  }
+
+  .celebration__forever small {
+    font-size: 1.5rem;
+  }
+
+  .celebration__forever p {
+    font-size: 1.55rem;
+  }
+
+  .celebration__button {
+    width: 100%;
+    max-width: 280px;
+  }
+}
