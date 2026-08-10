@@ -1,0 +1,24 @@
+.gallery-title {
+  margin-bottom: 35px;
+  background: linear-gradient(90deg, #fff, #ffd6e4);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.gallery-title h1 {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  background: linear-gradient(90deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+}
+
+.gallery-title p {
+  color: #bdbdc8d9;
+  font-size: 1.05rem;
+}

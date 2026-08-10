@@ -39,7 +39,6 @@ const CanvasStars = () => {
       vx: (Math.random() - 0.5) * 0.05,
       vy: Math.random() * 0.04 + 0.01,
     }));
-    console.log(stars);
     const drawStars = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       stars.forEach((star) => {

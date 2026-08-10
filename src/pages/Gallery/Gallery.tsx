@@ -7,6 +7,7 @@ import GalleryThumbnails from "../../components/Gallery/GalleryThumbnails/Galler
 import galleryMusic from "../../assets/music/gallery.mp3";
 import BackgroundMusic from "../../components/BackgroundMusic/BackgroundMusic";
 import { useNavigate } from "react-router-dom";
+import GalleryHeader from "../../components/Gallery/GalleryHeader/GalleryHeader";
 
 const Gallery = () => {
   const [activeId, setActiveId] = useState(1);
@@ -29,10 +30,7 @@ const Gallery = () => {
   return (
     <section className="gallery">
       <BackgroundMusic src={galleryMusic} volume={0.5} loop />
-      <div className="gallery-title">
-        <h1>Our Memories ❤️</h1>
-        <p>Every picture tells a part of our story.</p>
-      </div>
+      <GalleryHeader />
       <GalleryThumbnails
         items={galleryData}
         activeId={activeId}
