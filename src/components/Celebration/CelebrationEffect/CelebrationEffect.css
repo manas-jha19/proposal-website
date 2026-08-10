@@ -1,0 +1,382 @@
+/* =====================================================
+   AURORA
+===================================================== */
+
+.celebration__aurora {
+  position: fixed;
+  inset: 0;
+
+  z-index: -4;
+
+  overflow: hidden;
+}
+
+.celebration__aurora > * {
+  width: 100%;
+  height: 100%;
+}
+
+/* =====================================================
+   DARK ROMANTIC OVERLAY
+===================================================== */
+
+.celebration__overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: -3;
+
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(255, 70, 140, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(180deg, rgba(5, 9, 24, 0.35), rgba(5, 8, 20, 0.72));
+}
+
+/* =====================================================
+   FIREWORKS
+===================================================== */
+
+.celebration__fireworks {
+  position: fixed;
+  inset: 0;
+
+  z-index: -1;
+
+  pointer-events: none;
+}
+
+.firework {
+  --size: 130px;
+
+  position: absolute;
+
+  width: var(--size);
+  height: var(--size);
+
+  transform: translate(-50%, -50%) scale(0);
+
+  opacity: 0;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    var(--firework-color) 0 3px,
+    transparent 4px
+  );
+
+  filter: drop-shadow(0 0 8px var(--firework-color))
+    drop-shadow(0 0 20px var(--firework-color));
+
+  animation: fireworkBurst 5.5s ease-out infinite;
+
+  animation-delay: var(--firework-delay);
+}
+
+/* Firework rays */
+
+.firework::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  border-radius: 50%;
+
+  background: repeating-conic-gradient(
+    from 0deg,
+    var(--firework-color) 0deg 2deg,
+    transparent 2deg 18deg
+  );
+
+  mask-image: radial-gradient(
+    circle,
+    transparent 0 10%,
+    black 15% 40%,
+    transparent 72%
+  );
+
+  -webkit-mask-image: radial-gradient(
+    circle,
+    transparent 0 10%,
+    black 15% 40%,
+    transparent 72%
+  );
+
+  filter: drop-shadow(0 0 5px var(--firework-color));
+}
+
+/* Bright center */
+
+.firework::after {
+  content: "";
+
+  position: absolute;
+
+  width: 12px;
+  height: 12px;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  background: #fff;
+
+  box-shadow:
+    0 0 8px #fff,
+    0 0 20px var(--firework-color),
+    0 0 35px var(--firework-color);
+}
+
+@keyframes fireworkBurst {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.1);
+  }
+
+  12% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.25);
+  }
+
+  22% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  38% {
+    opacity: 0.7;
+    transform: translate(-50%, -50%) scale(1.15);
+  }
+
+  52%,
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.35);
+  }
+}
+
+/* =====================================================
+   STARS
+===================================================== */
+
+.celebration__stars {
+  position: fixed;
+  inset: 0;
+
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+.celebration__stars span {
+  position: absolute;
+
+  width: 3px;
+  height: 3px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  box-shadow:
+    0 0 7px white,
+    0 0 14px rgba(255, 180, 220, 0.8);
+
+  animation: starTwinkle 3s ease-in-out infinite;
+}
+
+/* Different star positions */
+
+.celebration__stars span:nth-child(1) {
+  left: 8%;
+  top: 12%;
+  animation-delay: 0.2s;
+}
+.celebration__stars span:nth-child(2) {
+  left: 17%;
+  top: 78%;
+  animation-delay: 1s;
+}
+.celebration__stars span:nth-child(3) {
+  left: 25%;
+  top: 25%;
+  animation-delay: 1.8s;
+}
+.celebration__stars span:nth-child(4) {
+  left: 34%;
+  top: 68%;
+  animation-delay: 0.5s;
+}
+.celebration__stars span:nth-child(5) {
+  left: 44%;
+  top: 8%;
+  animation-delay: 2.1s;
+}
+.celebration__stars span:nth-child(6) {
+  left: 56%;
+  top: 18%;
+  animation-delay: 0.8s;
+}
+.celebration__stars span:nth-child(7) {
+  left: 66%;
+  top: 72%;
+  animation-delay: 1.5s;
+}
+.celebration__stars span:nth-child(8) {
+  left: 74%;
+  top: 28%;
+  animation-delay: 2.4s;
+}
+.celebration__stars span:nth-child(9) {
+  left: 84%;
+  top: 68%;
+  animation-delay: 0.4s;
+}
+.celebration__stars span:nth-child(10) {
+  left: 92%;
+  top: 20%;
+  animation-delay: 1.2s;
+}
+
+.celebration__stars span:nth-child(11) {
+  left: 12%;
+  top: 48%;
+  animation-delay: 2.5s;
+}
+.celebration__stars span:nth-child(12) {
+  left: 30%;
+  top: 42%;
+  animation-delay: 1.1s;
+}
+.celebration__stars span:nth-child(13) {
+  left: 48%;
+  top: 82%;
+  animation-delay: 0.7s;
+}
+.celebration__stars span:nth-child(14) {
+  left: 62%;
+  top: 45%;
+  animation-delay: 2s;
+}
+.celebration__stars span:nth-child(15) {
+  left: 78%;
+  top: 52%;
+  animation-delay: 1.7s;
+}
+.celebration__stars span:nth-child(16) {
+  left: 90%;
+  top: 82%;
+  animation-delay: 0.9s;
+}
+.celebration__stars span:nth-child(17) {
+  left: 5%;
+  top: 88%;
+  animation-delay: 2.3s;
+}
+.celebration__stars span:nth-child(18) {
+  left: 97%;
+  top: 42%;
+  animation-delay: 0.3s;
+}
+
+@keyframes starTwinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.6);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.celebration__hearts {
+  position: fixed;
+  inset: 0;
+
+  z-index: 1;
+
+  pointer-events: none;
+}
+
+.celebration__hearts span {
+  position: absolute;
+
+  bottom: -40px;
+
+  color: rgba(255, 125, 170, 0.55);
+
+  font-size: 22px;
+
+  filter: drop-shadow(0 0 8px rgba(255, 80, 150, 0.6));
+
+  animation: heartFloat 9s linear infinite;
+}
+
+.celebration__hearts span:nth-child(1) {
+  left: 8%;
+  animation-delay: 0s;
+}
+
+.celebration__hearts span:nth-child(2) {
+  left: 20%;
+  animation-delay: 3s;
+}
+
+.celebration__hearts span:nth-child(3) {
+  left: 35%;
+  animation-delay: 5s;
+}
+
+.celebration__hearts span:nth-child(4) {
+  left: 68%;
+  animation-delay: 1s;
+}
+
+.celebration__hearts span:nth-child(5) {
+  left: 82%;
+  animation-delay: 4s;
+}
+
+.celebration__hearts span:nth-child(6) {
+  left: 92%;
+  animation-delay: 6s;
+}
+
+@keyframes heartFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.7);
+  }
+
+  15% {
+    opacity: 0.7;
+  }
+
+  70% {
+    opacity: 0.35;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-100vh) scale(1.2) rotate(15deg);
+  }
+}
+@media (max-width: 768px) {
+  .firework {
+    --size: 90px;
+  }
+}
