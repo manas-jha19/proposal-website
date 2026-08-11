@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import TimelineHero from "./TimelineHero/TimelineHero";
 import TimelineContent from "./TimelineContent/TimelineContent";
 import NextSection from "../ui/NextSection/NextSection";
-import Gallery from "../../pages/Gallery/Gallery";
 
 import { useNavigate } from "react-router-dom";
 
@@ -41,7 +40,7 @@ const TimelineDetails = ({ item, isLastStory }: TimelineDetailsProps) => {
       <TimelineContent item={item} />
       {isLastStory && (
         <NextSection
-          item={item.galleryPreview}
+          galleryImage={item.galleryPreview}
           title="Every memory has a picture ❤️"
           description="Let's relive every beautiful moment together."
           buttonText="Open Our Gallery ❤️→"

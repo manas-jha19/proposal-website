@@ -1,7 +1,7 @@
-import { type ReactNode } from "react";
+import type { ReactNode } from "react";
 import "./MainLayout.css";
 interface MainLayoutProps {
-  children: React.ReactNode;
+  children: ReactNode;
 }
 const MainLayout = ({ children }: MainLayoutProps) => {
   return (
