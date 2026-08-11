@@ -13,7 +13,69 @@
 
 The website takes the visitor through multiple immersive pages, each representing a different part of the story — from the opening moment to the final celebration.
 
+## 🌐 Live Demo
+
+> Experience the complete proposal journey online. ❤️
+
+<p align="center">
+  <a href="https://proposal-website-liard.vercel.app">
+    <strong>💖 View Live Website →</strong>
+  </a>
+</p>
+
+## 📸 Project Screenshots
+
+### 🌸 Welcome
+
+<p align="center">
+  <img src="./screenshots/welcome.png" width="390" alt="Welcome Page" />
+</p>
+
 ---
+
+### 💕 Our Story — Timeline
+
+<p align="center">
+  <img src="./screenshots/timeline.png" width="390" alt="Timeline Page" />
+</p>
+
+### 💕 Our Story — Wide Timeline
+
+<p align="center">
+  <img src="./screenshots/timelineWide.png" width="390" alt="Wide Timeline Page" />
+</p>
+
+---
+
+### 🖼️ Our Memories — Gallery
+
+<p align="center">
+  <img src="./screenshots/gallery.png" width="390" alt="Gallery Page" />
+</p>
+
+---
+
+### 💌 A Letter From My Heart
+
+<p align="center">
+  <img src="./screenshots/letter.png" width="390" alt="Letter Page" />
+</p>
+
+---
+
+### 💍 The Proposal
+
+<p align="center">
+  <img src="./screenshots/proposal.png" width="390" alt="Proposal Page" />
+</p>
+
+---
+
+### 🎉 Celebration
+
+<p align="center">
+  <img src="./screenshots/celebration.png" width="390" alt="Celebration Page" />
+</p>
 
 ## 🌹 Experience Flow
 
@@ -69,7 +131,7 @@ The website takes the visitor through multiple immersive pages, each representin
 - Git
 - GitHub
 
-# 💝 Customize Your Story
+## 💝 Customize Your Story
 
 The website is designed to make personalization simple.
 
@@ -261,7 +323,7 @@ src/assets/images/
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 The project follows a modular React + TypeScript structure.
 
@@ -282,6 +344,14 @@ src/
 
 ```text
 proposal-website
+├── screenshots
+│   ├── celebration.png
+│   ├── gallery.png
+│   ├── letter.png
+│   ├── proposal.png
+│   ├── timeline.png
+│   ├── timelineWide.png
+│   └── welcome.png
 ├── src
 │   ├── assets
 │   │   ├── images
@@ -427,7 +497,6 @@ proposal-website
 │   ├── types
 │   │   ├── gallery.ts
 │   │   ├── Letter.ts
-│   │   ├── profile.ts
 │   │   ├── proposal.ts
 │   │   └── timeline.ts
 │   ├── App.tsx
@@ -503,7 +572,7 @@ Before getting started, make sure you have:
 1. Clone the repository
 
 ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/manas-jha19/proposal-website.git
 ```
 
 2. Navigate into the project
@@ -589,28 +658,31 @@ Try:
 ```bash
 npm install
 npm run dev
+```
 
 If the problem continues, check the terminal for the exact error message.
 
-❌ An image is not showing
+### ❌ An image is not showing
 
 Check:
 
-The image exists in the correct folder.
-The filename is correct.
-The file extension is correct.
-The image reference matches the filename.
-❌ Music is not playing
+- The image exists in the correct folder.
+- The filename is correct.
+- The file extension is correct.
+- The image reference matches the filename.
+
+### ❌ Music is not playing
 
 Check:
 
-The audio file exists inside src/assets/music/.
-The filename is correct.
-The file extension is correct.
-The music reference points to the correct file.
+- The audio file exists inside `src/assets/music/`.
+- The filename is correct.
+- The file extension is correct.
+- The music reference points to the correct file.
 
 > ⚠️ Modern browsers may restrict automatic audio playback until the user interacts with the page.
-```
+
+---
 
 ## 👨‍💻 Author
 
